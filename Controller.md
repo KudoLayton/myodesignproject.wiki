@@ -1,7 +1,7 @@
 # Controller
 
 ## 사용 하드웨어
--Raspberry PI
+[[Raspberry PI 2 Model B]]
 
 ## 기능
 * [[Myo 인식]]
