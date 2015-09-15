@@ -1,5 +1,5 @@
-# Myo를 이용한 소형 군용 차량 제어 시스템
+# Myo Control Car project
 
-## 항목
+## index
 
 [[Controller]]
