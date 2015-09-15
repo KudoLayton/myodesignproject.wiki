@@ -18,3 +18,6 @@ Java에서 제공하는 표준 API중 Serial Comm API가 없기 때문에 [[RXTX
 이 중 **console=ttyAMA0,115200 kgdboc=ttyAMA0,115200**를 삭제하여 다음과 같이 만들었다.
 
 `dwc_otg.lpm_enable=0 rpitestmode=1 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait`
+
+##사용 포트
+이전에도 언급 했듯이 Raspberry PI의 GPIO핀에 있는 시리얼 포트(**/dev/ttyAMA0**)를 이용하였다.
