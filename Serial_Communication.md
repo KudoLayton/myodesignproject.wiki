@@ -1,7 +1,5 @@
 # Serial Communication(시리얼 통신)
 
-Java에서 제공하는 표준 API중 Serial Comm API가 없기 때문에 [[RXTX]]를 이용하여 구현한다.
-
 ## Raspberry PI 설정
 본 프로젝트에서는 Raspberry PI의 GPIO Serial 핀을 사용하기 위해 다음과 같은 설정을 하였다.
 * /etc/inittab 파일 수정
@@ -21,3 +19,6 @@ Java에서 제공하는 표준 API중 Serial Comm API가 없기 때문에 [[RXTX
 
 ##사용 포트
 이전에도 언급 했듯이 Raspberry PI의 GPIO핀에 있는 시리얼 포트(**/dev/ttyAMA0**)를 이용하였다.
+
+##구현
+Java에서 제공하는 표준 API중 Serial Comm API가 없기 때문에 [[RXTX]]를 이용하여 구현한다.
