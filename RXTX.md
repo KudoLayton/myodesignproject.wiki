@@ -1,6 +1,6 @@
 # RXTX
 
-[[공식 홈페이지|-ref http://rxtx.qbang.org/wiki/index.php/Main_Page]]
+[[공식 홈페이지|http://rxtx.qbang.org/wiki/index.php/Main_Page -ref]]
 
 ## 사용 버전
 2015년 9월 15일 기준 라즈베리파이 최신 버전인 **RXTX-2.2pre2** 를 사용한다.
