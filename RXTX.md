@@ -5,7 +5,7 @@
 ## 사용 버전
 2015년 9월 15일 기준 라즈베리파이 최신 버전인 **RXTX-2.2pre2** 를 사용한다.
 
-[[바이너리 파일 다운로드 링크|-ref http://rxtx.qbang.org/pub/rxtx/rxtx-2.2pre2-bins.zip]]
+[[바이너리 파일 다운로드 링크|http://rxtx.qbang.org/pub/rxtx/rxtx-2.2pre2-bins.zip]]
 
 ## 라이브러리 사용법
 ### 라즈베리 파이 설정
@@ -36,7 +36,7 @@ Windows Eclipse상에서 jar파일을 만들 때는 반드시 'Runnable jar'로 
 ## 예제
 RXTX에 있는 기본적인 TwoWaySerialComm예제를 Raspberry PI의 GPIO Serial에서 사용할 수 있도록 변형한 것이다.
 
-[[원본|-ref http://rxtx.qbang.org/wiki/index.php/Two_way_communcation_with_the_serial_port]]
+[[원본|http://rxtx.qbang.org/wiki/index.php/Two_way_communcation_with_the_serial_port]]
 
     import gnu.io.CommPort;
     import gnu.io.CommPortIdentifier;
