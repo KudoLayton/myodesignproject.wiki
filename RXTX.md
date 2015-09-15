@@ -26,6 +26,7 @@
 
 ### 단일 **'.java'** 컴파일 및 실행 시
 단일 '.java'컴파일 및 실행시에는 다음 명령어를 사용한다.
+
     javac -cp /usr/share/java/RXTXcomm.jar:. 파일이름.java
     java -Djava.library.path=/usr/lib/jni -cp /usr/share/java/RXTXcomm.jar:. 파일이름
 
