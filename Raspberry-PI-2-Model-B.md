@@ -1,7 +1,7 @@
 # Raspberry PI 2 Model B
 
 ## 사용 OS
-* Raspbian GNU/Linux 7
+* Raspbian (Wheezy) GNU/Linux 7
 
 ## 하드 웨어 스펙
 * CPU: Broadcom BCM2836
